@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Review Queue{% endblock %}
+{% block body %}
+  <h2>Review Queue <span class="pill PENDING_REVIEW">{{ pending|length }} pending</span></h2>
+  <p class="meta">A human must confirm each AI-flagged violation before any fine is issued.</p>
+
+  {% if not pending %}
+    <div class="card empty">🎉 Nothing pending. The queue is clear.</div>
+  {% endif %}
+
+  {% for v in pending %}
+  <div class="card">
+    <div class="grid">
+      <img class="thumb" src="{{ url_for('evidence', fname=v.evidence_image.split('/')[-1]) }}" alt="evidence">
+      <div class="meta">
+        <b>#{{ v.id }} · {{ v.vehicle_class }}</b> &nbsp;
+        plate: <b>{{ v.plate_text or 'UNREADABLE' }}</b><br>
+        {{ v.violation_type }} ({{ v.violation_code }})<br>
+        {{ v.location }} · frame {{ v.frame_no }} · track age {{ v.track_age }}<br>
+        <a class="link" href="{{ url_for('evidence', fname=v.evidence_clip.split('/')[-1]) }}" target="_blank">▶ view evidence clip</a>
+      </div>
+      <form class="inline" method="post" action="{{ url_for('review_decision', vid=v.id, decision='approve') }}">
+        <input type="text" name="reviewer" placeholder="your name" value="web-officer">
+        <input type="text" name="note" placeholder="note (optional)">
+        <button class="btn-ok" type="submit">✓ Approve & Issue</button>
+        <button class="btn-bad" type="submit"
+                formaction="{{ url_for('review_decision', vid=v.id, decision='reject') }}">✗ Reject</button>
+      </form>
+    </div>
+  </div>
+  {% endfor %}
+{% endblock %}

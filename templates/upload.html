@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Upload Video{% endblock %}
+{% block body %}
+  <h2>Upload a Video</h2>
+  <p class="meta">
+    For special cases — an accident, a complaint clip, a special enforcement drive —
+    an officer uploads a video here. The server saves it and runs the same detection
+    pipeline a live camera would, then flagged violations appear in the Review Queue.
+  </p>
+  <div class="card">
+    <form method="post" enctype="multipart/form-data">
+      <label class="fld">Video file (.mp4 / .avi / .mov / .mkv)</label>
+      <input type="file" name="video" accept="video/*" required>
+      <div style="margin-top:16px">
+        <button class="btn-accent" type="submit">⬆ Upload &amp; Analyse</button>
+      </div>
+    </form>
+  </div>
+  <div class="card meta">
+    <b>What happens next (industry-shaped flow):</b><br>
+    1. File is saved to <code>data/videos/</code> &nbsp;(real systems: S3/MinIO object storage)<br>
+    2. A background detection job starts &nbsp;(real systems: a queue worker, e.g. Celery)<br>
+    3. Confirmed violations are written to the DB and queued for review<br>
+    4. You review &amp; Approve/Reject them on the Review Queue page
+  </div>
+{% endblock %}

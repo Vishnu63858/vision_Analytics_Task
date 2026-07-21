@@ -1,0 +1,10 @@
+{
+  "_README": "Ground truth = the CORRECT answer a human verified, used to score the detector. For each video, list every REAL violation. The evaluator compares the detector's output against this. A detected violation counts as correct (true positive) if it matches a ground-truth entry within 'frame_tolerance' frames and the same vehicle_class. To expand: watch a video, note each real violation's frame, add it here.",
+  "frame_tolerance": 40,
+  "videos": {
+    "car-detection.mp4": [
+      { "frame": 220, "vehicle_class": "car", "note": "red car crosses the centre line" }
+    ],
+    "person-bicycle-car-detection.mp4": []
+  }
+}

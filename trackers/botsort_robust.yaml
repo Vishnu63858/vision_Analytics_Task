@@ -1,0 +1,39 @@
+# BoT-SORT — robust, high-accuracy vehicle tracking for continuous identity.
+#
+# Why BoT-SORT over plain ByteTrack for THIS project (dashcam / moving camera):
+#   * gmc_method (Global Motion Compensation) cancels the camera's own motion
+#     before matching, so a vehicle keeps its ID even as the dashcam pans/turns —
+#     the single biggest cause of ID switches in moving-camera footage.
+#   * with_reid adds APPEARANCE re-identification: a vehicle that is briefly
+#     occluded (or missed for a few sampled frames) is re-matched by how it LOOKS,
+#     not just where it is — so the identity survives the gap instead of getting a
+#     new ID. `model: auto` reuses the detector's own features, so there is no
+#     extra model to download and it runs on this CPU.
+#   * A longer track_buffer keeps a lost track "alive" longer, giving motion + the
+#     ReID appearance cue time to recover it.
+#
+# Together these give the continuous, stable per-vehicle identity the pipeline
+# relies on (fine a vehicle once, measure how long it's tracked, avoid the ID-swap
+# "collision" false positives).
+
+tracker_type: botsort
+
+# ── Association thresholds ────────────────────────────────────────────────────
+track_high_thresh: 0.25   # first-stage match gate
+track_low_thresh:  0.1    # second-stage gate recovers weak/among-occlusion detections
+new_track_thresh:  0.25   # start a new ID only above this (fewer spurious tracks)
+match_thresh:      0.8     # IoU/cost association gate
+fuse_score:        true    # fuse detection score into matching (stabilises weak dets)
+
+# ── Track lifetime ────────────────────────────────────────────────────────────
+# Frames to keep a lost track alive before dropping its ID. Higher = survives
+# longer occlusions (bumped from the default 30). NOTE: counted in PROCESSED
+# frames, so with FRAME_STRIDE=4 this is ~180 source frames of memory.
+track_buffer: 45
+
+# ── BoT-SORT: camera-motion compensation + appearance ReID ────────────────────
+gmc_method:        sparseOptFlow  # compensate dashcam/camera motion (sparse optical flow — cheap)
+proximity_thresh:  0.5            # min IoU before ReID is even considered
+appearance_thresh: 0.5            # appearance-similarity gate for a ReID match
+with_reid:         true           # re-identify vehicles by appearance across gaps
+model:             auto           # reuse the YOLO detector's features (no extra model, CPU-friendly)

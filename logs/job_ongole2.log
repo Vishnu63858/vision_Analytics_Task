@@ -1,0 +1,916 @@
+14:54:13 | INFO    | APP      | Logging initialised -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/logs/app.log
+14:54:13 | INFO    | APP      | === visionAnalytics run starting ===
+14:54:19 | INFO    | VISION   | Loading YOLO model 'yolo11m.pt' (downloads on first run)...
+14:54:20 | INFO    | VISION   | YOLO ready in 0.8s
+14:54:20 | INFO    | DB       | Ensuring 'violations' and 'jobs' tables exist with current schema
+14:54:20 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+14:54:20 | INFO    | VISION   | Video opened: ongole2.mp4  (1920x1080 @ 30fps, 112 frames)
+14:54:20 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+14:54:30 | INFO    | VLM      | Gemini client ready (model=gemini-2.5-pro)
+14:54:31 | WARNING | VLM      | Gemini gemini-2.5-pro unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+14:54:42 | WARNING | VLM      | Gemini gemini-2.0-flash unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+14:55:10 | INFO    | VLM      | VLM location: Delhi, Delhi (conf=0.95)
+14:55:10 | INFO    | VISION   | Video location resolved to: Delhi, Delhi
+14:55:10 | INFO    | VISION   | Virtual violation line at y=810 (75% down the frame)
+14:55:10 | INFO    | VISION   | Line orientation = horizontal
+14:55:10 | INFO    | VISION   | Tracker = bytetrack.yaml (Ultralytics built-in)
+14:55:10 | INFO    | VISION   | Annotated output video -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/annotated_ongole2.mp4
+[W714 14:55:31.514677141 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:31.551327491 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:31.596295494 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:31.649295483 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:37.133482143 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:37.179324432 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:37.222556243 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:37.271419448 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:38.176232957 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:38.210333764 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:55:39 | DEBUG   | VISION   | frame 4/112: 5 vehicle(s) detected
+[W714 14:55:45.162408954 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:45.204187589 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:45.269359059 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:45.315298271 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:51.993390637 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:51.035724664 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:51.084372763 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:51.117984019 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:52.088102751 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:52.129052034 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:55:53 | DEBUG   | VISION   | frame 8/112: 5 vehicle(s) detected
+[W714 14:55:58.616410484 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:58.671703495 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:58.728433138 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:55:58.799897805 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:04.594634936 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:04.685067479 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:04.715909449 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:04.774083185 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:05.831309717 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:05.873264144 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:56:07 | DEBUG   | VISION   | frame 12/112: 4 vehicle(s) detected
+[W714 14:56:12.474973321 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:12.503657919 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:12.662037472 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:12.703567776 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:18.118208829 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:18.162346495 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:18.198783054 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:18.256329984 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:19.164739530 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:19.205717823 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:56:21 | DEBUG   | VISION   | frame 16/112: 3 vehicle(s) detected
+[W714 14:56:25.485368236 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:25.525319601 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:25.575988222 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:25.621317927 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:31.265376170 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:31.309172578 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:31.348746122 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:31.392312519 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:32.292176926 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:32.325890577 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:56:33 | DEBUG   | VISION   | frame 20/112: 4 vehicle(s) detected
+[W714 14:56:38.787887448 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:38.839500614 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:38.881112137 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:38.918989346 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:44.265345961 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:44.293254592 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:44.330484577 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:44.372399703 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:45.223816604 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:45.263429083 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:56:46 | DEBUG   | VISION   | frame 24/112: 6 vehicle(s) detected
+[W714 14:56:51.329846685 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:51.374995620 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:51.416384081 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:51.458481070 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:56.904375401 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:56.945051572 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:56.975331203 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:57.995595849 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:58.981284880 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:56:58.007240617 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:56:59 | DEBUG   | VISION   | frame 28/112: 6 vehicle(s) detected
+[W714 14:57:04.379469754 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:04.411456470 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:04.451707202 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:04.492314172 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:09.728368826 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:09.755289900 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:09.798076354 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:09.824298084 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:10.691434847 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:10.724656282 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:57:12 | DEBUG   | VISION   | frame 32/112: 6 vehicle(s) detected
+[W714 14:57:17.429367863 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:17.492385856 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:17.542659597 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:17.604647052 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:23.622434120 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:23.680085992 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:23.759999298 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:23.808718836 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:24.697363608 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:24.731263346 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:57:26 | DEBUG   | VISION   | frame 36/112: 6 vehicle(s) detected
+[W714 14:57:30.624599065 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:30.668846355 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:30.718387779 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:30.839606136 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:36.149178613 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:36.189706610 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:36.227104337 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:36.271189463 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:37.432306565 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:37.470859902 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:57:39 | DEBUG   | VISION   | frame 40/112: 5 vehicle(s) detected
+[W714 14:57:43.630166855 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:43.670339209 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:43.708359238 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:43.756442144 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:48.907978148 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:48.946307952 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:49.990361181 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:49.026982750 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:49.956047676 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:50.991442022 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:57:51 | DEBUG   | VISION   | frame 44/112: 4 vehicle(s) detected
+[W714 14:57:56.648363350 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:56.695189132 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:56.727954017 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:57:56.768299359 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:02.039153802 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:02.069391473 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:02.101407285 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:02.135323364 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:03.028539600 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:03.065840228 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:58:04 | DEBUG   | VISION   | frame 48/112: 6 vehicle(s) detected
+[W714 14:58:09.442472071 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:09.471929887 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:09.496517679 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:09.538345529 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:14.940411486 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:15.998971740 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:15.048433069 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:15.089310723 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:15.913768184 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:15.955866666 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:58:17 | DEBUG   | VISION   | frame 52/112: 5 vehicle(s) detected
+[W714 14:58:22.290358850 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:22.336648601 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:22.366402229 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:22.394314120 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:28.766158597 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:28.824341372 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:28.913835157 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:28.964838021 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:30.110147649 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:30.150382411 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:58:32 | DEBUG   | VISION   | frame 56/112: 6 vehicle(s) detected
+[W714 14:58:36.570681304 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:36.634863289 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:36.688533413 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:36.764603730 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:42.183240359 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:42.272383888 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:42.308622786 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:42.367310905 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:43.344712108 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:43.384514997 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:58:45 | DEBUG   | VISION   | frame 60/112: 5 vehicle(s) detected
+[W714 14:58:50.279020493 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:50.311321905 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:50.361815184 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:50.408525239 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:56.332426991 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:56.372180788 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:56.414417237 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:56.459299558 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:57.353365196 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:58:57.392435864 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:58:58 | DEBUG   | VISION   | frame 64/112: 5 vehicle(s) detected
+[W714 14:59:04.529022622 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:59:04.581297648 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:59:04.646389444 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:59:04.689210706 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:59:09.927388011 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:59:09.970323188 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:59:10.039732251 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:59:10.079320177 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:59:11.169567988 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:59:11.217298213 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:59:12 | DEBUG   | VISION   | frame 68/112: 6 vehicle(s) detected
+14:59:12 | WARNING | VISION   | VIOLATION CONFIRMED: vehicle id=7 (motorcycle) crossed the line at frame 68 (track age=16) -> queuing for review
+14:59:12 | INFO    | VISION   | Evidence image saved -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/red_light_line_cross_ongole2_f68_id7.jpg
+14:59:13 | INFO    | ANPR     | Loading trained plate detector: /home/ajuservvm/Vishnu/Vision_Analytics_Task/models/license_plate_detector.pt
+14:59:30 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.83)
+14:59:30 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_6w9anm1c_input.PNG', '/tmp/tess_6w9anm1c', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+14:59:42 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.83)
+14:59:42 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_b0b1esrp_input.PNG', '/tmp/tess_b0b1esrp', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+14:59:58 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.83)
+14:59:58 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_p655el8q_input.PNG', '/tmp/tess_p655el8q', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:00:10 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.83)
+15:00:10 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_1pizt0sn_input.PNG', '/tmp/tess_1pizt0sn', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:00:21 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.83)
+15:00:21 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_hpnijshu_input.PNG', '/tmp/tess_hpnijshu', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:00:37 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.83)
+15:00:37 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_hdi6gmwb_input.PNG', '/tmp/tess_hdi6gmwb', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:00:52 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.83)
+15:00:52 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_1iy7mrq8_input.PNG', '/tmp/tess_1iy7mrq8', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:01:09 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.83)
+15:01:09 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_y9_84k2f_input.PNG', '/tmp/tess_y9_84k2f', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:01:23 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.83)
+15:01:23 | WARNING | ANPR     | OCR engine 'paddleocr' unavailable (No module named 'paddleocr') — falling back to Tesseract. Use paddleocr on a Jetson/AVX2 box.
+15:01:23 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_wtiotfpc_input.PNG', '/tmp/tess_wtiotfpc', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:01:23 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_jzacqo9n_input.PNG', '/tmp/tess_jzacqo9n', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:01:29 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_e0e7n_38_input.PNG', '/tmp/tess_e0e7n_38', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:01:34 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_9tqfcuzn_input.PNG', '/tmp/tess_9tqfcuzn', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:01:34 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_k5e6ke84_input.PNG', '/tmp/tess_k5e6ke84', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:01:39 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_u7yeneij_input.PNG', '/tmp/tess_u7yeneij', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:01:44 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_nr5dqxgq_input.PNG', '/tmp/tess_nr5dqxgq', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:01:52 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__bhxaamx_input.PNG', '/tmp/tess__bhxaamx', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:01:58 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_x86ab65y_input.PNG', '/tmp/tess_x86ab65y', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:05 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_c7b42svq_input.PNG', '/tmp/tess_c7b42svq', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:05 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_p2h_8qtr_input.PNG', '/tmp/tess_p2h_8qtr', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:12 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_gzp5kcdi_input.PNG', '/tmp/tess_gzp5kcdi', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:15 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_6c85r_d2_input.PNG', '/tmp/tess_6c85r_d2', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:22 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__acsit_z_input.PNG', '/tmp/tess__acsit_z', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:29 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_48zpu0p8_input.PNG', '/tmp/tess_48zpu0p8', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:32 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_mtfogp7e_input.PNG', '/tmp/tess_mtfogp7e', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:32 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_oqdw0yzr_input.PNG', '/tmp/tess_oqdw0yzr', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:36 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_e0ys9hmg_input.PNG', '/tmp/tess_e0ys9hmg', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:38 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_qgell5vo_input.PNG', '/tmp/tess_qgell5vo', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:38 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_pff3eclc_input.PNG', '/tmp/tess_pff3eclc', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:42 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_pyazepu3_input.PNG', '/tmp/tess_pyazepu3', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:46 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_yunnjs5t_input.PNG', '/tmp/tess_yunnjs5t', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:47 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_hzudizqb_input.PNG', '/tmp/tess_hzudizqb', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:47 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_8re33v02_input.PNG', '/tmp/tess_8re33v02', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:51 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_mz3nm5lo_input.PNG', '/tmp/tess_mz3nm5lo', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:51 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_56awsl6z_input.PNG', '/tmp/tess_56awsl6z', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:55 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_2s9t786r_input.PNG', '/tmp/tess_2s9t786r', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:58 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_hjsa2cji_input.PNG', '/tmp/tess_hjsa2cji', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:02:58 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_ulw4c9cd_input.PNG', '/tmp/tess_ulw4c9cd', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:03:02 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_myjcm2t9_input.PNG', '/tmp/tess_myjcm2t9', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:03:06 | DEBUG   | ANPR     | ANPR: no readable text found in any region
+15:03:06 | WARNING | VLM      | Gemini gemini-2.5-pro unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:03:18 | WARNING | VLM      | Gemini gemini-2.0-flash unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:03:48 | INFO    | VLM      | VLM plate read: 'DL8SCW0784' (votes=['DL8SCW0784'])
+15:03:48 | INFO    | ANPR     | VLM plate fallback: 'DL8SCW0784' valid=True (OCR had 'None')
+15:03:48 | INFO    | VISION   | Plate: DL8SCW0784 (conf=0.90 valid=True)
+15:03:50 | DEBUG   | VISION   | Started evidence clip (buffered 61 before-frames) -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/clip_red_light_line_cross_ongole2_f68_id7.mp4
+15:03:50 | DEBUG   | DB       | INSERT violation: class=motorcycle plate=DL8SCW0784 type=RED_LIGHT_LINE_CROSS
+15:03:50 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:03:51 | INFO    | DB       | Complaint stored in DB with id=102 (this is the challan number)
+15:03:51 | INFO    | VISION   | --- RED_LIGHT_LINE_CROSS #102 QUEUED FOR REVIEW (status=PENDING_REVIEW) ---
+[W714 15:03:56.142648947 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:03:56.182321038 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:03:56.243163395 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:03:56.288647629 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:02.103373774 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:02.142367724 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:02.185983793 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:02.229373205 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:03.148642875 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:03.183251726 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:04:04 | DEBUG   | VISION   | frame 72/112: 7 vehicle(s) detected
+[W714 15:04:10.033385673 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:10.069303327 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:10.109372991 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:10.155487920 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:15.542987158 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:15.580768906 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:15.622099705 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:15.660804577 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:16.599309370 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:16.626268423 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:04:18 | DEBUG   | VISION   | frame 76/112: 7 vehicle(s) detected
+[W714 15:04:23.074771321 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:23.130913098 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:23.193382627 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:23.232231852 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:28.940384603 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:29.995472647 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:29.036420808 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:29.069332422 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:30.103283299 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:30.142700846 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:04:31 | DEBUG   | VISION   | frame 80/112: 8 vehicle(s) detected
+15:04:31 | WARNING | ACCIDENT | POSSIBLE COLLISION: ids 25 & 22 overlap IoU=0.56 @frame 80
+15:04:31 | INFO    | VISION   | Evidence image saved -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/possible_collision_ongole2_f80_id25.jpg
+[W714 15:04:34.457642257 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:34.494712469 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:34.541291679 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:34.576123077 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:38.160412517 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:38.208397332 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:38.254344700 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:38.304045109 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:39.181127694 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:39.222370526 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:40.360261943 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:40.378413503 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:04:40 | DEBUG   | ANPR     | localise: 0 candidate plate region(s) (+whole-crop fallback)
+15:04:40 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_9ut029_b_input.PNG', '/tmp/tess_9ut029_b', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:04:43.783490732 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:43.843467670 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:43.903221605 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:43.956705377 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:47.395443203 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:47.439657648 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:47.491581431 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:47.531063402 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:48.655468684 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:48.695535390 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:49.846171927 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:49.867466231 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:04:50 | DEBUG   | ANPR     | localise: 0 candidate plate region(s) (+whole-crop fallback)
+15:04:50 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__gnq3pxr_input.PNG', '/tmp/tess__gnq3pxr', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:04:53.897372991 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:53.936025690 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:54.990439410 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:54.016401050 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:57.783056189 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:57.834655780 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:57.875111924 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:57.961355138 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:59.117550286 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:04:59.155391334 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:00.357433082 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:00.376411921 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:05:00 | DEBUG   | ANPR     | localise: 1 candidate plate region(s) (+whole-crop fallback)
+15:05:00 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_txhz02l1_input.PNG', '/tmp/tess_txhz02l1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:05:09.634377392 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:09.682376653 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:09.728416130 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:09.765368470 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:13.290784715 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:13.334193241 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:13.380968522 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:13.454319174 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:14.730432411 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:14.780313164 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:16.241868719 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:16.266290623 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:05:16 | DEBUG   | ANPR     | localise: 1 candidate plate region(s) (+whole-crop fallback)
+15:05:16 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_4glfeml9_input.PNG', '/tmp/tess_4glfeml9', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:05:43.486122626 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:43.526563858 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:43.569694843 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:43.619361311 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:48.119479275 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:48.158989412 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:48.192442510 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:48.223671093 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:49.292806404 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:49.338377504 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:50.612522284 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:50.620451596 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:05:50 | DEBUG   | ANPR     | localise: 1 candidate plate region(s) (+whole-crop fallback)
+15:05:50 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_sgcvq73o_input.PNG', '/tmp/tess_sgcvq73o', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:05:53.976509275 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:54.009364280 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:54.043440665 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:54.073385614 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:58.130433878 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:58.200428182 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:58.246885970 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:58.286926182 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:59.498990069 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:05:59.535987710 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:01.153419050 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:01.172680754 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:06:01 | DEBUG   | ANPR     | localise: 1 candidate plate region(s) (+whole-crop fallback)
+15:06:01 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_githj0fm_input.PNG', '/tmp/tess_githj0fm', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:06:04.195465990 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:04.252546280 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:04.312503592 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:04.367035897 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:08.205030171 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:08.244419242 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:08.278762091 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:08.322379519 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:09.354236542 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:09.377122560 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:10.619989905 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:10.655356736 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:06:10 | DEBUG   | ANPR     | localise: 2 candidate plate region(s) (+whole-crop fallback)
+15:06:10 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_qemvm9v3_input.PNG', '/tmp/tess_qemvm9v3', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:06:13.978465339 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:14.019439888 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:14.063452469 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:14.118207978 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:17.572569945 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:17.605412189 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:17.641478638 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:17.673708287 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:18.932255923 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:18.967029326 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:20.451338492 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:20.490110454 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:06:20 | DEBUG   | ANPR     | localise: 1 candidate plate region(s) (+whole-crop fallback)
+15:06:20 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_2pdbsdmw_input.PNG', '/tmp/tess_2pdbsdmw', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:06:29.530433268 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:29.558639478 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:29.595895926 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:29.639570542 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:33.965405160 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:34.030702790 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:34.089284780 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:34.136304324 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:35.370341035 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:35.417333350 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:36.715137561 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:06:36.738750899 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:06:36 | DEBUG   | ANPR     | localise: 0 candidate plate region(s) (+whole-crop fallback)
+15:06:36 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_d80pumfx_input.PNG', '/tmp/tess_d80pumfx', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:06:37 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_k_pa9ce2_input.PNG', '/tmp/tess_k_pa9ce2', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:06:43 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_1f7zoygg_input.PNG', '/tmp/tess_1f7zoygg', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:06:49 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_zicml61d_input.PNG', '/tmp/tess_zicml61d', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:06:49 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_b_5zmi92_input.PNG', '/tmp/tess_b_5zmi92', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:06:53 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_sxaq200l_input.PNG', '/tmp/tess_sxaq200l', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:06:58 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__4s0m6an_input.PNG', '/tmp/tess__4s0m6an', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:07:02 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__s_4o9bo_input.PNG', '/tmp/tess__s_4o9bo', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:07:07 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_vpmdta2x_input.PNG', '/tmp/tess_vpmdta2x', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:07:11 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_i3affyga_input.PNG', '/tmp/tess_i3affyga', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:07:11 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_lajzyc1__input.PNG', '/tmp/tess_lajzyc1_', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:07:16 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_lx7mvjx2_input.PNG', '/tmp/tess_lx7mvjx2', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:07:21 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_yphw3py__input.PNG', '/tmp/tess_yphw3py_', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:07:23 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_58tigq2w_input.PNG', '/tmp/tess_58tigq2w', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:07:27 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_6qek752r_input.PNG', '/tmp/tess_6qek752r', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:07:33 | DEBUG   | ANPR     | ANPR: no readable text found in any region
+15:07:33 | WARNING | VLM      | Gemini gemini-2.5-pro unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:07:45 | WARNING | VLM      | Gemini gemini-2.0-flash unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:08:16 | INFO    | VISION   | Plate: UNREADABLE (conf=0.00 valid=False)
+15:08:18 | DEBUG   | VISION   | Started evidence clip (buffered 61 before-frames) -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/clip_possible_collision_ongole2_f80_id25.mp4
+15:08:18 | DEBUG   | DB       | INSERT violation: class=car plate=None type=POSSIBLE_COLLISION
+15:08:18 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:08:19 | INFO    | DB       | Complaint stored in DB with id=103 (this is the challan number)
+15:08:19 | INFO    | VISION   | --- POSSIBLE_COLLISION #103 QUEUED FOR REVIEW (status=PENDING_REVIEW) ---
+[W714 15:08:25.133347953 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:25.190854880 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:25.228437915 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:25.273307882 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:31.090385213 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:31.194025496 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:31.233421267 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:31.272145649 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:32.259553271 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:32.301070879 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:08:34 | DEBUG   | VISION   | frame 84/112: 7 vehicle(s) detected
+[W714 15:08:39.211361702 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:39.254314429 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:39.292344899 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:39.330396602 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:44.890235668 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:44.927312275 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:44.968549295 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:45.010313556 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:45.963346863 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:46.989925475 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:08:47 | DEBUG   | VISION   | frame 88/112: 5 vehicle(s) detected
+[W714 15:08:52.848332379 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:52.905811242 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:52.941620106 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:53.980390565 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:58.573414999 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:58.622620971 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:58.679204489 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:58.720382810 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:59.646292171 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:08:59.702247740 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:09:01 | DEBUG   | VISION   | frame 92/112: 6 vehicle(s) detected
+[W714 15:09:06.501601644 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:06.563922855 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:06.611190069 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:06.648318107 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:12.043406597 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:12.086737426 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:12.140372558 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:12.196403666 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:13.354154145 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:13.396242062 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:09:15 | DEBUG   | VISION   | frame 96/112: 6 vehicle(s) detected
+15:09:15 | WARNING | VISION   | VIOLATION CONFIRMED: vehicle id=9 (motorcycle) crossed the line at frame 96 (track age=20) -> queuing for review
+15:09:15 | INFO    | VISION   | Evidence image saved -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/red_light_line_cross_ongole2_f96_id9.jpg
+[W714 15:09:18.223837697 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:18.281367379 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:18.337436407 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:18.408133152 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:21.848595491 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:21.887971800 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:21.929510493 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:21.971145392 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:22.911484229 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:22.954056291 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:24.250368348 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:24.283424402 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:09:24 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.74)
+15:09:24 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_81dwcbjp_input.PNG', '/tmp/tess_81dwcbjp', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:09:27.442363910 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:27.479393947 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:27.519390712 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:27.566138290 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:31.033355271 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:31.075561293 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:31.113760621 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:31.151428957 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:32.090376232 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:32.131274820 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:33.360589519 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:33.372293753 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:09:33 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.74)
+15:09:33 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__wo_nodf_input.PNG', '/tmp/tess__wo_nodf', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:09:36.535441152 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:36.565337242 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:36.589428388 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:36.625302447 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:39.770601727 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:39.809949152 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:39.849450201 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:39.892935885 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:40.890364894 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:40.922926247 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:42.005985091 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:42.020834308 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:09:42 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.74)
+15:09:42 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_0409ymn0_input.PNG', '/tmp/tess_0409ymn0', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:09:45.213875846 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:45.238983053 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:45.284598209 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:45.330588577 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:48.892405681 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:48.923348724 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:48.952437984 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:49.985311644 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:49.858617259 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:49.904680881 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:51.136421743 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:51.155333819 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:09:51 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.72)
+15:09:51 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_rigj8qfo_input.PNG', '/tmp/tess_rigj8qfo', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:09:54.708041911 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:54.746648359 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:54.786408654 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:54.829549513 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:58.064302979 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:58.102235223 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:58.145735365 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:58.191863596 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:59.231762384 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:09:59.286680241 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:00.536660309 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:00.562117028 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:10:00 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.72)
+15:10:00 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_9101bsni_input.PNG', '/tmp/tess_9101bsni', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:10:03.771178615 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:03.817052120 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:03.858948251 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:03.886789332 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:07.473471129 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:07.514681652 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:07.552394681 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:07.578230009 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:08.489765688 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:08.532686260 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:09.875902545 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:09.894283846 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:10:10 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.72)
+15:10:10 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_tl29t2s5_input.PNG', '/tmp/tess_tl29t2s5', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:10:13.532385289 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:13.578444516 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:13.612259125 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:13.659606792 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:16.876754845 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:16.918811651 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:16.947421591 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:17.979346985 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:18.979388049 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:18.059750758 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:19.416386048 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:19.442628643 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:10:19 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.74)
+15:10:19 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_0e3zuu63_input.PNG', '/tmp/tess_0e3zuu63', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:10:27.831034235 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:27.906614856 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:27.965341551 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:28.001292167 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:31.536423803 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:31.570308391 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:31.600398846 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:31.633894371 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:32.604392852 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:32.641506065 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:33.741435289 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:33.771367917 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:10:33 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.74)
+15:10:33 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_8phmvq___input.PNG', '/tmp/tess_8phmvq__', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+[W714 15:10:39.442300978 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:39.482359336 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:39.524107821 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:39.561327847 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:43.162488485 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:43.202625080 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:43.248265010 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:43.290311835 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:44.370387265 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:44.408577713 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:45.732994579 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:10:45.755470292 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:10:45 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.72)
+15:10:45 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__1r4htp3_input.PNG', '/tmp/tess__1r4htp3', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:01 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_pc8zec41_input.PNG', '/tmp/tess_pc8zec41', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:06 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_bj9rapdg_input.PNG', '/tmp/tess_bj9rapdg', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:10 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_if00jvxd_input.PNG', '/tmp/tess_if00jvxd', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:34 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_lmu659jo_input.PNG', '/tmp/tess_lmu659jo', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:34 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_e0532fc1_input.PNG', '/tmp/tess_e0532fc1', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:41 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_dv9f45hw_input.PNG', '/tmp/tess_dv9f45hw', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:41 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_p2vd9zmw_input.PNG', '/tmp/tess_p2vd9zmw', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:41 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_vdyvtr9x_input.PNG', '/tmp/tess_vdyvtr9x', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:48 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_vtnorjxg_input.PNG', '/tmp/tess_vtnorjxg', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:49 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_xiyqf6cq_input.PNG', '/tmp/tess_xiyqf6cq', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:11:55 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_rb75ogrt_input.PNG', '/tmp/tess_rb75ogrt', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:01 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_t_nrdzv6_input.PNG', '/tmp/tess_t_nrdzv6', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:01 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_6nej7kbw_input.PNG', '/tmp/tess_6nej7kbw', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:02 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_gzmoho_e_input.PNG', '/tmp/tess_gzmoho_e', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:06 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_wsdsy18d_input.PNG', '/tmp/tess_wsdsy18d', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:06 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_h8b490ks_input.PNG', '/tmp/tess_h8b490ks', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:11 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_ihedjzrj_input.PNG', '/tmp/tess_ihedjzrj', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:14 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_tybas0b__input.PNG', '/tmp/tess_tybas0b_', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:15 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_zd7xh6fb_input.PNG', '/tmp/tess_zd7xh6fb', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:18 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_pbh_dkyr_input.PNG', '/tmp/tess_pbh_dkyr', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:21 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_e9ofaqv0_input.PNG', '/tmp/tess_e9ofaqv0', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:24 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_otiraw5a_input.PNG', '/tmp/tess_otiraw5a', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:29 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_qagtfpar_input.PNG', '/tmp/tess_qagtfpar', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:34 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_1e8cm6_r_input.PNG', '/tmp/tess_1e8cm6_r', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:34 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_2wvy4e0z_input.PNG', '/tmp/tess_2wvy4e0z', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:39 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_g_uv8cft_input.PNG', '/tmp/tess_g_uv8cft', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:43 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_2ox9_csk_input.PNG', '/tmp/tess_2ox9_csk', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:45 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_ys3cg9k2_input.PNG', '/tmp/tess_ys3cg9k2', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:50 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_47ts11m6_input.PNG', '/tmp/tess_47ts11m6', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:55 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_fgqhhw77_input.PNG', '/tmp/tess_fgqhhw77', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:12:56 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_vj1xhf82_input.PNG', '/tmp/tess_vj1xhf82', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:03 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_tb41d4eu_input.PNG', '/tmp/tess_tb41d4eu', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:07 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_23n2t1___input.PNG', '/tmp/tess_23n2t1__', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:09 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_n5z2jq40_input.PNG', '/tmp/tess_n5z2jq40', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:16 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_i702v1e3_input.PNG', '/tmp/tess_i702v1e3', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:24 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_cxu4x8jb_input.PNG', '/tmp/tess_cxu4x8jb', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:29 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_nod6_6v5_input.PNG', '/tmp/tess_nod6_6v5', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:35 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_ewqh5jsw_input.PNG', '/tmp/tess_ewqh5jsw', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:43 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_shq0lm9g_input.PNG', '/tmp/tess_shq0lm9g', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:43 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_b0lv06r6_input.PNG', '/tmp/tess_b0lv06r6', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:51 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_3eh75hyd_input.PNG', '/tmp/tess_3eh75hyd', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:13:59 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_tl6khw7z_input.PNG', '/tmp/tess_tl6khw7z', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:14:04 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_a5xmolos_input.PNG', '/tmp/tess_a5xmolos', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:14:08 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_fkj1hffh_input.PNG', '/tmp/tess_fkj1hffh', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:14:15 | DEBUG   | ANPR     | ANPR: no readable text found in any region
+15:14:15 | WARNING | VLM      | Gemini gemini-2.5-pro unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:14:27 | WARNING | VLM      | Gemini gemini-2.0-flash unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:15:10 | INFO    | VLM      | VLM plate read: 'DL1SAK3271' (votes=['DL1SAK3271'])
+15:15:10 | INFO    | ANPR     | VLM plate fallback: 'DL1SAK3271' valid=True (OCR had 'None')
+15:15:10 | INFO    | VISION   | Plate: DL1SAK3271 (conf=0.90 valid=True)
+15:15:13 | DEBUG   | VISION   | Started evidence clip (buffered 61 before-frames) -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/clip_red_light_line_cross_ongole2_f96_id9.mp4
+15:15:13 | DEBUG   | DB       | INSERT violation: class=motorcycle plate=DL1SAK3271 type=RED_LIGHT_LINE_CROSS
+15:15:13 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:15:13 | INFO    | DB       | Complaint stored in DB with id=104 (this is the challan number)
+15:15:13 | INFO    | VISION   | --- RED_LIGHT_LINE_CROSS #104 QUEUED FOR REVIEW (status=PENDING_REVIEW) ---
+15:15:13 | WARNING | VISION   | VIOLATION CONFIRMED: vehicle id=30 (motorcycle) crossed the line at frame 96 (track age=7) -> queuing for review
+15:15:13 | INFO    | VISION   | Evidence image saved -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/red_light_line_cross_ongole2_f96_id30.jpg
+15:15:23 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.82)
+15:15:23 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_ow3rhz2p_input.PNG', '/tmp/tess_ow3rhz2p', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:15:40 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.83)
+15:15:40 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_px7h6qeb_input.PNG', '/tmp/tess_px7h6qeb', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:15:50 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.83)
+15:15:50 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_5p5mel4n_input.PNG', '/tmp/tess_5p5mel4n', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:16:02 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.84)
+15:16:02 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_67ivm7_w_input.PNG', '/tmp/tess_67ivm7_w', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:16:21 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.84)
+15:16:21 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_5oldcfwr_input.PNG', '/tmp/tess_5oldcfwr', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:16:37 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.85)
+15:16:37 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_ckpk3ia4_input.PNG', '/tmp/tess_ckpk3ia4', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:16:48 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.84)
+15:16:48 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_y45h1y4__input.PNG', '/tmp/tess_y45h1y4_', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:17:05 | DEBUG   | ANPR     | plate detector: 1 region(s) (best conf=0.84)
+15:17:05 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_ttlfqf_i_input.PNG', '/tmp/tess_ttlfqf_i', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'txt']
+15:17:18 | DEBUG   | ANPR     | plate detector: 2 region(s) (best conf=0.82)
+15:17:18 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_2ztv3mr6_input.PNG', '/tmp/tess_2ztv3mr6', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:17:23 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__a9cynse_input.PNG', '/tmp/tess__a9cynse', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:17:27 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_7i_qpvxg_input.PNG', '/tmp/tess_7i_qpvxg', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:17:33 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_e6hioay4_input.PNG', '/tmp/tess_e6hioay4', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:17:40 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_x0dgshzz_input.PNG', '/tmp/tess_x0dgshzz', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:17:44 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_b_92s346_input.PNG', '/tmp/tess_b_92s346', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:17:50 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_qljesxed_input.PNG', '/tmp/tess_qljesxed', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:17:50 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_fjjoozh__input.PNG', '/tmp/tess_fjjoozh_', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:17:57 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_cuud5ot6_input.PNG', '/tmp/tess_cuud5ot6', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:01 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_xueciyfi_input.PNG', '/tmp/tess_xueciyfi', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:09 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_4xz8pxkx_input.PNG', '/tmp/tess_4xz8pxkx', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:15 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_jzxj_xac_input.PNG', '/tmp/tess_jzxj_xac', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:20 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_a_m2iyl0_input.PNG', '/tmp/tess_a_m2iyl0', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:20 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_78omnvgx_input.PNG', '/tmp/tess_78omnvgx', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:27 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_0ur9zsqu_input.PNG', '/tmp/tess_0ur9zsqu', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:28 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_tuvbzj7a_input.PNG', '/tmp/tess_tuvbzj7a', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:33 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_516d5arf_input.PNG', '/tmp/tess_516d5arf', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:37 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_k7i5d8g9_input.PNG', '/tmp/tess_k7i5d8g9', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:39 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_p99uug2z_input.PNG', '/tmp/tess_p99uug2z', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:43 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_rfffkx4f_input.PNG', '/tmp/tess_rfffkx4f', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:48 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_zsrb6s8u_input.PNG', '/tmp/tess_zsrb6s8u', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:53 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_mm65vp8w_input.PNG', '/tmp/tess_mm65vp8w', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:18:57 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_cn9jxlsh_input.PNG', '/tmp/tess_cn9jxlsh', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:02 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_a4qihlgw_input.PNG', '/tmp/tess_a4qihlgw', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:05 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_gnx2qf_j_input.PNG', '/tmp/tess_gnx2qf_j', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:05 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_opqjz400_input.PNG', '/tmp/tess_opqjz400', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:11 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_m_3_ep5j_input.PNG', '/tmp/tess_m_3_ep5j', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:16 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_m8_5too4_input.PNG', '/tmp/tess_m8_5too4', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:17 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_h089td0c_input.PNG', '/tmp/tess_h089td0c', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:20 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_bxpfdvbf_input.PNG', '/tmp/tess_bxpfdvbf', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:23 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_8dhy6krm_input.PNG', '/tmp/tess_8dhy6krm', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:27 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_vbhsn9rh_input.PNG', '/tmp/tess_vbhsn9rh', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:32 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_z7jdm2ft_input.PNG', '/tmp/tess_z7jdm2ft', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:35 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_m7a9hd8n_input.PNG', '/tmp/tess_m7a9hd8n', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:35 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_b1oj1bjq_input.PNG', '/tmp/tess_b1oj1bjq', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:40 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_atb771t5_input.PNG', '/tmp/tess_atb771t5', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:40 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_rsnafgeu_input.PNG', '/tmp/tess_rsnafgeu', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:46 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_w82lvp7r_input.PNG', '/tmp/tess_w82lvp7r', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:46 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_pizxl67d_input.PNG', '/tmp/tess_pizxl67d', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:51 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_nlqupk5z_input.PNG', '/tmp/tess_nlqupk5z', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:51 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_87adjr_d_input.PNG', '/tmp/tess_87adjr_d', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:19:56 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_jjbte53l_input.PNG', '/tmp/tess_jjbte53l', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:20:01 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_pgakqjez_input.PNG', '/tmp/tess_pgakqjez', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:20:06 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_ikc9qzbz_input.PNG', '/tmp/tess_ikc9qzbz', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:20:08 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_e28_zs84_input.PNG', '/tmp/tess_e28_zs84', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:20:09 | DEBUG   | ANPR     | ANPR: no readable text found in any region
+15:20:10 | WARNING | VLM      | Gemini gemini-2.5-pro unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:20:21 | WARNING | VLM      | Gemini gemini-2.0-flash unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:20:51 | INFO    | VLM      | VLM plate read: 'DL1SAK3271' (votes=['DL1SAK3271'])
+15:20:51 | INFO    | ANPR     | VLM plate fallback: 'DL1SAK3271' valid=True (OCR had 'None')
+15:20:51 | INFO    | VISION   | Plate: DL1SAK3271 (conf=0.90 valid=True)
+15:20:53 | DEBUG   | VISION   | Started evidence clip (buffered 61 before-frames) -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/clip_red_light_line_cross_ongole2_f96_id30.mp4
+15:20:53 | DEBUG   | DB       | INSERT violation: class=motorcycle plate=DL1SAK3271 type=RED_LIGHT_LINE_CROSS
+15:20:53 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:20:54 | INFO    | DB       | Complaint stored in DB with id=105 (this is the challan number)
+15:20:54 | INFO    | VISION   | --- RED_LIGHT_LINE_CROSS #105 QUEUED FOR REVIEW (status=PENDING_REVIEW) ---
+[W714 15:20:59.369230358 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:20:59.423108977 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:20:59.477762946 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:20:59.527958882 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:05.796375555 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:05.834598027 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:05.873759598 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:05.922088350 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:06.977328566 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:07.031181792 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:21:08 | DEBUG   | VISION   | frame 100/112: 6 vehicle(s) detected
+15:21:08 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:21:27 | DEBUG   | VISION   | Transcoded to H.264 (browser-playable): /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/clip_red_light_line_cross_ongole2_f68_id7.mp4
+15:21:27 | INFO    | VISION   | Evidence clip finalised -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/clip_red_light_line_cross_ongole2_f68_id7.mp4
+[W714 15:21:32.822410624 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:32.887121900 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:32.976840911 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:33.015634046 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:38.489394083 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:38.537471026 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:38.625366429 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:38.720543180 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:39.877887170 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:39.932394626 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:21:42 | DEBUG   | VISION   | frame 104/112: 6 vehicle(s) detected
+[W714 15:21:48.843639571 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:48.962574274 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:49.015377041 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:49.057555802 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:54.791354412 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:54.835309730 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:54.878615641 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:54.920321016 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:55.974812085 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:21:56.021383632 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:21:58 | DEBUG   | VISION   | frame 108/112: 4 vehicle(s) detected
+[W714 15:22:04.316445095 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:22:04.366040262 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:22:04.421050628 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:22:04.471332689 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:22:10.474397145 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:22:10.504266523 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:22:10.536368771 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:22:10.559549281 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:22:11.402711334 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:22:11.446229613 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:22:13 | DEBUG   | VISION   | frame 112/112: 5 vehicle(s) detected
+15:22:29 | DEBUG   | VISION   | Transcoded to H.264 (browser-playable): /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/clip_possible_collision_ongole2_f80_id25.mp4
+15:22:29 | INFO    | VISION   | Evidence clip finalised -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/clip_possible_collision_ongole2_f80_id25.mp4
+15:22:44 | DEBUG   | VISION   | Transcoded to H.264 (browser-playable): /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/clip_red_light_line_cross_ongole2_f96_id9.mp4
+15:22:59 | DEBUG   | VISION   | Transcoded to H.264 (browser-playable): /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/clip_red_light_line_cross_ongole2_f96_id30.mp4
+15:23:23 | DEBUG   | VISION   | Transcoded to H.264 (browser-playable): /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/annotated_ongole2.mp4
+15:23:23 | INFO    | VISION   | DONE: processed 112 frames in 1692.3s (0.1 fps). 4 candidate(s).
+15:23:23 | INFO    | VISION   | VLM pass over 4 flagged clip(s)...
+15:23:26 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:23:26 | INFO    | VLM      | Asking VLM (gemini) about 6 frame(s)...
+15:23:29 | WARNING | VLM      | Gemini gemini-2.5-pro unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:23:39 | WARNING | VLM      | Gemini gemini-2.0-flash unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:24:10 | INFO    | VLM      | VLM verdict: issue=True type=no_helmet sev=medium — A scooter driver and passenger are traveling on the road without wearing protective helmets.
+15:24:10 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:24:11 | DEBUG   | DB       | Updated violation #102 fields: ['narration', 'vlm_type', 'vlm_confidence']
+15:24:11 | WARNING | VISION   |   #102 CONFIRMED by VLM: A scooter driver and passenger are traveling on the road without wearing protective helmet
+15:24:15 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:24:15 | INFO    | VLM      | Asking VLM (gemini) about 6 frame(s)...
+15:24:16 | WARNING | VLM      | Gemini gemini-2.5-pro unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:24:28 | WARNING | VLM      | Gemini gemini-2.0-flash unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:25:01 | INFO    | VLM      | VLM verdict: issue=True type=no_helmet sev=medium — The driver and pillion passenger on the scooter directly ahead are traveling without wearing safety 
+15:25:01 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:25:01 | DEBUG   | DB       | Updated violation #103 fields: ['narration', 'vlm_type', 'vlm_confidence']
+15:25:01 | WARNING | VISION   |   #103 CONFIRMED by VLM: The driver and pillion passenger on the scooter directly ahead are traveling without weari
+15:25:01 | INFO    | VISION   | VLM pass done: 2 confirmed, 2 auto-rejected, 0 left pending (VLM unavailable)
+15:25:01 | INFO    | VISION   | VLM scene-scan over whole video (catches helmet/parking/wrong-side/…)...
+15:25:06 | INFO    | VLM      | analyze_video: sampled 6 keyframes from /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/videos/ongole2.mp4
+15:25:06 | INFO    | VLM      | Asking VLM (gemini) about 6 frame(s)...
+15:25:08 | WARNING | VLM      | Gemini gemini-2.5-pro unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:25:20 | WARNING | VLM      | Gemini gemini-2.0-flash unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:25:50 | INFO    | VLM      | VLM verdict: issue=True type=no_helmet sev=medium — A motorcycle rider and their passenger are traveling on a public road without safety helmets.
+[W714 15:25:54.039441547 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:25:54.061358378 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:25:54.090403357 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:25:54.123351023 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:25:57.416517702 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:25:57.449394331 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:25:57.485470464 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:25:57.517968974 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:25:58.826360647 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:25:58.868687577 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:26:00.266918480 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 15:26:00.298092623 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+15:26:00 | DEBUG   | ANPR     | plate detector: 4 region(s) (best conf=0.66)
+15:26:00 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_h0p6881o_input.PNG', '/tmp/tess_h0p6881o', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:03 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_enrdj8cn_input.PNG', '/tmp/tess_enrdj8cn', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:08 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_j0ipxt31_input.PNG', '/tmp/tess_j0ipxt31', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:12 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_h_ye9vle_input.PNG', '/tmp/tess_h_ye9vle', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:16 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_3xudehpo_input.PNG', '/tmp/tess_3xudehpo', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:21 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_w0k4xlpk_input.PNG', '/tmp/tess_w0k4xlpk', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:24 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_z5ffi37x_input.PNG', '/tmp/tess_z5ffi37x', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:29 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_jt64fvhy_input.PNG', '/tmp/tess_jt64fvhy', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:33 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_phpflyjm_input.PNG', '/tmp/tess_phpflyjm', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:36 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_hup0hfic_input.PNG', '/tmp/tess_hup0hfic', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:36 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_rczzu69r_input.PNG', '/tmp/tess_rczzu69r', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:40 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_m5ts8fws_input.PNG', '/tmp/tess_m5ts8fws', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:43 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_g0eysede_input.PNG', '/tmp/tess_g0eysede', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:47 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_q3z7yb1j_input.PNG', '/tmp/tess_q3z7yb1j', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:51 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_sgg9ofdi_input.PNG', '/tmp/tess_sgg9ofdi', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:55 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__9sxaf1g_input.PNG', '/tmp/tess__9sxaf1g', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:26:56 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_8r6q72w7_input.PNG', '/tmp/tess_8r6q72w7', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:01 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_s99qmq_m_input.PNG', '/tmp/tess_s99qmq_m', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:07 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_e225ttx__input.PNG', '/tmp/tess_e225ttx_', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:07 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_be0_03sm_input.PNG', '/tmp/tess_be0_03sm', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:13 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_r6ycc4s0_input.PNG', '/tmp/tess_r6ycc4s0', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:18 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_uchpq5wi_input.PNG', '/tmp/tess_uchpq5wi', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:21 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_bjno1me7_input.PNG', '/tmp/tess_bjno1me7', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:24 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_rebqi1gf_input.PNG', '/tmp/tess_rebqi1gf', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:30 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_kilb4k3j_input.PNG', '/tmp/tess_kilb4k3j', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:30 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_uv58_1l__input.PNG', '/tmp/tess_uv58_1l_', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:33 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__deiui2x_input.PNG', '/tmp/tess__deiui2x', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:38 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_wat7cw_h_input.PNG', '/tmp/tess_wat7cw_h', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:41 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_xm09_n2e_input.PNG', '/tmp/tess_xm09_n2e', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:47 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_pcsguidp_input.PNG', '/tmp/tess_pcsguidp', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:27:53 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_t9xeksgp_input.PNG', '/tmp/tess_t9xeksgp', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:28:07 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_nz_3zt4o_input.PNG', '/tmp/tess_nz_3zt4o', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:28:19 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_k_ow4sfv_input.PNG', '/tmp/tess_k_ow4sfv', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:28:26 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_5wppqfsg_input.PNG', '/tmp/tess_5wppqfsg', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:28:40 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_c61rruiv_input.PNG', '/tmp/tess_c61rruiv', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:28:52 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_az5ngih2_input.PNG', '/tmp/tess_az5ngih2', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:28:59 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_lisp1r3a_input.PNG', '/tmp/tess_lisp1r3a', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:29:09 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_en7pjblc_input.PNG', '/tmp/tess_en7pjblc', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:29:16 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_o2q7onaf_input.PNG', '/tmp/tess_o2q7onaf', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:29:22 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_jcxx7hsl_input.PNG', '/tmp/tess_jcxx7hsl', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:29:33 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_v9cfwsxh_input.PNG', '/tmp/tess_v9cfwsxh', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:29:38 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_qh02e680_input.PNG', '/tmp/tess_qh02e680', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:29:39 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_w8220r70_input.PNG', '/tmp/tess_w8220r70', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:29:48 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_j7p6snnu_input.PNG', '/tmp/tess_j7p6snnu', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:29:56 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_x5w9ruij_input.PNG', '/tmp/tess_x5w9ruij', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:30:03 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_bgp4tarc_input.PNG', '/tmp/tess_bgp4tarc', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:30:10 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_w2lrqj_q_input.PNG', '/tmp/tess_w2lrqj_q', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:30:17 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_68e1tiuv_input.PNG', '/tmp/tess_68e1tiuv', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:30:18 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_hn8ccchh_input.PNG', '/tmp/tess_hn8ccchh', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:30:26 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess__f5mcfo5_input.PNG', '/tmp/tess__f5mcfo5', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:30:39 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_0inusijp_input.PNG', '/tmp/tess_0inusijp', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:30:51 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_op1t5cjr_input.PNG', '/tmp/tess_op1t5cjr', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:30:58 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_wciw_s5g_input.PNG', '/tmp/tess_wciw_s5g', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:31:09 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_8gtodqc5_input.PNG', '/tmp/tess_8gtodqc5', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:31:23 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_cn201_se_input.PNG', '/tmp/tess_cn201_se', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:31:24 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_qbl32qns_input.PNG', '/tmp/tess_qbl32qns', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:31:40 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_6tq85rio_input.PNG', '/tmp/tess_6tq85rio', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:31:56 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_k_23ms2u_input.PNG', '/tmp/tess_k_23ms2u', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '7', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:32:05 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_417_u878_input.PNG', '/tmp/tess_417_u878', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '8', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:32:20 | DEBUG   | pytesseract | ['tesseract', '/tmp/tess_t7uavk_0_input.PNG', '/tmp/tess_t7uavk_0', '-c', 'tessedit_create_tsv=1', '--oem', '3', '--psm', '13', '-c', 'tessedit_char_whitelist=ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789']
+15:32:32 | DEBUG   | ANPR     | ANPR: no readable text found in any region
+15:32:33 | WARNING | VLM      | Gemini gemini-2.5-pro unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:32:45 | WARNING | VLM      | Gemini gemini-2.0-flash unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+15:33:20 | INFO    | VLM      | VLM plate read: 'DL1SA3271' (votes=['DL1SA3271'])
+15:33:20 | INFO    | ANPR     | VLM plate fallback: 'DL1SA3271' valid=True (OCR had 'None')
+15:34:29 | DEBUG   | VISION   | Transcoded to H.264 (browser-playable): /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/vlmclip_ongole2.mp4
+15:34:29 | DEBUG   | DB       | INSERT violation: class=(vlm) plate=DL1SA3271 type=NO_HELMET
+15:34:29 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:34:30 | INFO    | DB       | Complaint stored in DB with id=106 (this is the challan number)
+15:34:30 | WARNING | VISION   | VLM SCENE VIOLATION #106 [no_helmet]: A motorcycle rider and their passenger are traveling on a public road without safety helme
+15:34:30 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:34:30 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+15:34:30 | INFO    | DB       | Job #39 DONE (4 violations)
+15:34:30 | INFO    | APP      | === run finished: 4 violation(s) ===

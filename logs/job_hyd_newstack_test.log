@@ -1,0 +1,109 @@
+14:39:10 | INFO    | APP      | Logging initialised -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/logs/app.log
+14:39:10 | INFO    | APP      | === visionAnalytics run starting ===
+14:39:16 | INFO    | VISION   | Loading YOLO model 'yolo11m.pt' (downloads on first run)...
+14:39:17 | INFO    | VISION   | YOLO ready in 1.1s
+14:39:17 | INFO    | DB       | Ensuring 'violations' and 'jobs' tables exist with current schema
+14:39:17 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+14:39:17 | INFO    | VISION   | Video opened: hyd_newstack_test.mp4  (1920x1080 @ 30fps, 600 frames)
+14:39:17 | DEBUG   | DB       | Opening SQLite connection -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/db/violations.db
+14:39:32 | INFO    | VLM      | Gemini client ready (model=gemini-2.5-pro)
+14:39:33 | WARNING | VLM      | Gemini gemini-2.5-pro unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+14:39:45 | WARNING | VLM      | Gemini gemini-2.0-flash unusable (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceed) — trying next model.
+14:40:21 | INFO    | VLM      | VLM location: Hyderabad, Telangana (conf=0.95)
+14:40:21 | INFO    | VISION   | Video location resolved to: Hyderabad, Telangana
+14:40:21 | INFO    | VISION   | Virtual violation line at y=810 (75% down the frame)
+14:40:21 | INFO    | VISION   | Line orientation = horizontal
+14:40:21 | INFO    | VISION   | Tracker = bytetrack.yaml (Ultralytics built-in)
+14:40:21 | INFO    | VISION   | Annotated output video -> /home/ajuservvm/Vishnu/Vision_Analytics_Task/data/evidence/annotated_hyd_newstack_test.mp4
+[W714 14:40:40.680440064 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:40.719084201 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:40.760369314 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:40.804316661 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:46.501432357 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:46.551744082 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:46.593830828 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:46.641110386 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:47.555325602 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:47.596397640 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:40:49 | DEBUG   | VISION   | frame 4/600: 4 vehicle(s) detected
+[W714 14:40:55.144465124 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:55.185310677 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:55.234676771 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:40:55.295586443 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:00.912712363 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:00.953542424 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:01.008432518 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:01.066884889 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:02.158290728 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:02.199334155 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:41:04 | DEBUG   | VISION   | frame 8/600: 3 vehicle(s) detected
+[W714 14:41:08.787995084 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:08.851365005 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:08.886409769 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:08.941910209 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:14.362222776 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:14.421290929 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:14.482344640 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:14.530298675 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:15.828313221 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:15.890563532 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:41:18 | DEBUG   | VISION   | frame 12/600: 3 vehicle(s) detected
+[W714 14:41:25.360012329 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:25.400133105 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:25.475415151 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:25.528876050 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:32.636353244 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:32.670628487 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:32.707166250 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:32.751890403 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:33.922321993 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:34.986312478 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:41:36 | DEBUG   | VISION   | frame 16/600: 3 vehicle(s) detected
+[W714 14:41:42.539361826 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:42.622990976 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:42.693197799 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:42.762673912 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:50.674393775 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:50.774264346 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:50.864338883 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:50.946261683 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:52.494942887 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:52.578567801 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:41:54 | DEBUG   | VISION   | frame 20/600: 4 vehicle(s) detected
+[W714 14:41:59.813330845 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:59.846267736 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:59.887374270 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:41:59.926381933 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:05.731377446 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:05.787308552 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:05.838825520 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:05.888308431 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:07.188276711 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:07.246895915 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:42:08 | DEBUG   | VISION   | frame 24/600: 3 vehicle(s) detected
+[W714 14:42:13.490451948 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:13.570270928 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:13.609641716 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:13.654457391 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:19.077373069 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:19.123313136 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:19.167364211 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:19.241294992 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:20.540947187 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:20.619324503 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:42:22 | DEBUG   | VISION   | frame 28/600: 3 vehicle(s) detected
+[W714 14:42:28.488973826 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:28.561481624 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:28.610734821 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:28.662333200 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:36.416344575 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:36.476245231 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:36.525915381 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:36.567307465 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:37.560696403 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:37.601529467 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+14:42:39 | DEBUG   | VISION   | frame 32/600: 2 vehicle(s) detected
+[W714 14:42:47.385918576 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:47.424799301 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:47.469752418 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W714 14:42:47.502565546 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.

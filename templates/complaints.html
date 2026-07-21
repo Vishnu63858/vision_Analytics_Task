@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Complaints{% endblock %}
+{% block body %}
+  <h2>All Complaints <span class="pill COMPLAINT_RAISED">{{ rows|length }}</span></h2>
+  {% if not rows %}
+    <div class="card empty">No violations recorded yet. Upload a video to begin.</div>
+  {% else %}
+  <div class="card">
+    <table>
+      <tr>
+        <th>#</th><th>Status</th><th>Vehicle</th><th>Plate</th><th>Violation</th>
+        <th>Location</th><th>Frame</th><th>Reviewer</th><th>Evidence</th><th>Challan</th>
+      </tr>
+      {% for v in rows %}
+      <tr>
+        <td>{{ v.id }}</td>
+        <td><span class="pill {{ v.status }}">{{ v.status }}</span></td>
+        <td>{{ v.vehicle_class }}</td>
+        <td>{{ v.plate_text or '—' }}</td>
+        <td>{{ v.violation_type }}</td>
+        <td>{{ v.location }}</td>
+        <td>{{ v.frame_no }}</td>
+        <td>{{ v.reviewer or '—' }}</td>
+        <td>{% if v.evidence_image %}<a class="link" target="_blank"
+              href="{{ url_for('evidence', fname=v.evidence_image.split('/')[-1]) }}">image</a>{% endif %}</td>
+        <td>{% if v.challan_pdf %}<a class="link" target="_blank"
+              href="{{ url_for('challan_pdf', vid=v.id) }}">PDF</a>{% else %}—{% endif %}</td>
+      </tr>
+      {% endfor %}
+    </table>
+  </div>
+  {% endif %}
+{% endblock %}

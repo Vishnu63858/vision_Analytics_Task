@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>visionAnalytics — {% block title %}{% endblock %}</title>
+  <style>
+    :root { --bg:#0f1320; --panel:#1a2030; --line:#2a3344; --txt:#e6ebf5;
+            --muted:#8a97ad; --ok:#2ecc71; --warn:#e67e22; --bad:#e74c3c; --accent:#3b82f6; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,Segoe UI,Roboto,sans-serif;
+           background:var(--bg); color:var(--txt); }
+    header { background:var(--panel); border-bottom:1px solid var(--line);
+             padding:14px 22px; display:flex; align-items:center; gap:24px; }
+    header h1 { font-size:17px; margin:0; letter-spacing:.3px; }
+    header h1 span { color:var(--accent); }
+    nav a { color:var(--muted); text-decoration:none; margin-right:18px; font-size:14px; }
+    nav a:hover, nav a.active { color:var(--txt); }
+    main { max-width:1100px; margin:24px auto; padding:0 18px; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:10px;
+            padding:16px; margin-bottom:16px; }
+    .grid { display:grid; grid-template-columns:160px 1fr auto; gap:16px; align-items:center; }
+    .thumb { width:160px; height:110px; object-fit:cover; border-radius:6px;
+             background:#000; border:1px solid var(--line); }
+    .meta b { color:var(--txt); } .meta { color:var(--muted); font-size:14px; line-height:1.7; }
+    .pill { font-size:11px; padding:2px 9px; border-radius:20px; font-weight:600; }
+    .PENDING_REVIEW { background:#3a2f14; color:#f4c430; }
+    .COMPLAINT_RAISED { background:#10331f; color:var(--ok); }
+    .REJECTED { background:#3a1717; color:var(--bad); }
+    button { cursor:pointer; border:none; border-radius:6px; padding:9px 16px;
+             font-size:14px; font-weight:600; color:#fff; }
+    .btn-ok { background:var(--ok); } .btn-bad { background:var(--bad); }
+    .btn-accent { background:var(--accent); }
+    input[type=text], input[type=file] { background:#0e1422; color:var(--txt);
+        border:1px solid var(--line); border-radius:6px; padding:9px; width:100%; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th,td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); }
+    th { color:var(--muted); font-weight:600; }
+    a.link { color:var(--accent); text-decoration:none; }
+    .flash { padding:11px 15px; border-radius:8px; margin-bottom:14px; font-size:14px; }
+    .flash.ok { background:#10331f; color:var(--ok); border:1px solid #1c5235; }
+    .flash.warn { background:#3a2f14; color:#f4c430; border:1px solid #5c4a18; }
+    .empty { color:var(--muted); text-align:center; padding:40px; }
+    label.fld { display:block; color:var(--muted); font-size:13px; margin:12px 0 5px; }
+    form.inline { display:flex; gap:8px; flex-direction:column; min-width:170px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>vision<span>Analytics</span></h1>
+    <nav>
+      <a href="{{ url_for('review_queue') }}">Review Queue</a>
+      <a href="{{ url_for('complaints') }}">Complaints</a>
+      <a href="{{ url_for('upload') }}">Upload Video</a>
+    </nav>
+  </header>
+  <main>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% for cat, msg in messages %}<div class="flash {{ cat }}">{{ msg }}</div>{% endfor %}
+    {% endwith %}
+    {% block body %}{% endblock %}
+  </main>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# visionAnalytics — prototype dependencies
+# (installed inside .venv; listed here for reproducibility)
+#
+# NOTE on hardware: this box is an Intel i7-3770 (no AVX2). onnxruntime and
+# EasyOCR's recogniser CRASH here (Illegal instruction). So we use Tesseract for
+# OCR. On an AVX2/GPU machine you can switch OCR_ENGINE="easyocr" in config.py.
+
+# ── Vision / ML ──────────────────────────────────────────────────────────────
+ultralytics>=8.4          # YOLO detection + built-in ByteTrack tracker
+opencv-python-headless    # video reading / frame ops
+easyocr                   # OCR (optional — needs AVX2/GPU; not used on this CPU)
+torch                     # CPU build: pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+torchvision               # keep torch + torchvision versions matched (both +cpu)
+numpy
+pytesseract               # plate OCR (default engine here; needs `tesseract-ocr` system binary)
+
+# ── Backend / API ────────────────────────────────────────────────────────────
+fastapi                   # primary dashboard API
+uvicorn[standard]         # ASGI server for FastAPI
+python-multipart          # file uploads (FastAPI Form/UploadFile)
+flask                     # alternative simpler dashboard (src/webapp.py)
+
+# ── VLM brain ────────────────────────────────────────────────────────────────
+google-genai              # Google Gemini client (needs a key in .gemini_key)
+
+# ── Documents ────────────────────────────────────────────────────────────────
+reportlab                 # generates the PDF e-challan
